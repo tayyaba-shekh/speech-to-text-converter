@@ -62,9 +62,6 @@ The app opens in your browser. Allow microphone access when the browser asks.
 
 > **Note:** An internet connection is needed, because the recognition is done by an online service.
 
-## Screenshots
-
-(Add your screenshots here)
 
 ## Future work
 
@@ -72,3 +69,6 @@ The app opens in your browser. Allow microphone access when the browser asks.
 - Punctuation and paragraph formatting
 - Longer audio recordings
 - An offline version
+
+## you can access the website throgh this link:-
+https://speech-to-text-aicw.streamlit.app/ 
